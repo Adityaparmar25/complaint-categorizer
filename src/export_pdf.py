@@ -69,19 +69,25 @@ _REGISTERED_DEVA_FONT_FILE: Optional[str] = None
 
 
 def register_devanagari_font() -> tuple[bool, Optional[str]]:
-    """Detect and register a Windows Devanagari TrueType font for ReportLab."""
+    """Detect and register a Windows or Linux Devanagari TrueType font for ReportLab."""
     global _REGISTERED_DEVA_FONT_FILE
     if _DEVA_FONT_NAME in pdfmetrics.getRegisteredFontNames():
         return True, _REGISTERED_DEVA_FONT_FILE
 
     fonts_dir = Path(os.environ.get("WINDIR", r"C:\Windows")) / "Fonts"
-    candidates = ("Nirmala.ttf", "Nirmala.ttc", "mangal.ttf", "aparaj.ttf")
-    for fname in candidates:
-        fpath = fonts_dir / fname
+    candidate_paths = [
+        fonts_dir / "Nirmala.ttf",
+        fonts_dir / "Nirmala.ttc",
+        fonts_dir / "mangal.ttf",
+        fonts_dir / "aparaj.ttf",
+        Path("/usr/share/fonts/truetype/noto/NotoSansDevanagari-Regular.ttf"),
+        Path("/usr/share/fonts/opentype/noto/NotoSansDevanagari-Regular.ttf"),
+    ]
+    for fpath in candidate_paths:
         if not fpath.exists():
             continue
         try:
-            if fname.lower().endswith(".ttc"):
+            if fpath.suffix.lower() == ".ttc":
                 pdfmetrics.registerFont(TTFont(_DEVA_FONT_NAME, str(fpath), subfontIndex=0))
             else:
                 pdfmetrics.registerFont(TTFont(_DEVA_FONT_NAME, str(fpath)))
