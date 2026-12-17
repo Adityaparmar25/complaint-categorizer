@@ -1,10 +1,9 @@
 pandas
-numpy
-scikit-learn
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+joblib==1.6.0
 openpyxl
 streamlit
 plotly
 reportlab
-joblib
-pyinstaller
-pytest
