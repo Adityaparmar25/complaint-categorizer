@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+openpyxl
+streamlit
+plotly
+reportlab
+joblib
+pyinstaller
+pytest

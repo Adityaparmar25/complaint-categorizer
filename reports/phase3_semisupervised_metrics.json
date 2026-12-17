@@ -1,0 +1,393 @@
+{
+  "controlled_experiment": {
+    "seed_rows": 799,
+    "unlabeled_pool_rows": 798,
+    "supervised_50": {
+      "val": {
+        "accuracy": 0.775,
+        "macro_precision": 0.6368,
+        "macro_recall": 0.5582,
+        "macro_f1": 0.5773,
+        "weighted_f1": 0.7469,
+        "rare_macro_f1": 0.492
+      },
+      "test": {
+        "accuracy": 0.7156,
+        "macro_precision": 0.6453,
+        "macro_recall": 0.5233,
+        "macro_f1": 0.5543,
+        "weighted_f1": 0.6852,
+        "rare_macro_f1": 0.4748
+      }
+    },
+    "self_trained_50_plus_pseudo": {
+      "selected_config": {
+        "tau": 0.75,
+        "cap_mode": "uncapped",
+        "margin_delta": 0.2,
+        "iterations_run": 2,
+        "accepted_count": 355,
+        "accepted_pct": 44.49,
+        "purity_pct": 90.42,
+        "passes_rare_guard": true
+      },
+      "val": {
+        "accuracy": 0.7812,
+        "macro_precision": 0.6475,
+        "macro_recall": 0.567,
+        "macro_f1": 0.5892,
+        "weighted_f1": 0.7591,
+        "rare_macro_f1": 0.492
+      },
+      "test": {
+        "accuracy": 0.725,
+        "macro_precision": 0.6487,
+        "macro_recall": 0.5376,
+        "macro_f1": 0.5715,
+        "weighted_f1": 0.7017,
+        "rare_macro_f1": 0.4748
+      }
+    },
+    "full_supervised_100": {
+      "val": {
+        "accuracy": 0.7969,
+        "macro_precision": 0.6953,
+        "macro_recall": 0.6186,
+        "macro_f1": 0.6389,
+        "weighted_f1": 0.7769,
+        "rare_macro_f1": 0.5685
+      },
+      "test": {
+        "accuracy": 0.7469,
+        "macro_precision": 0.6356,
+        "macro_recall": 0.5521,
+        "macro_f1": 0.573,
+        "weighted_f1": 0.7275,
+        "rare_macro_f1": 0.4602
+      }
+    },
+    "controlled_comparison_deltas": {
+      "test_macro_f1_vs_sup50": 0.0172,
+      "test_rare_macro_f1_vs_sup50": 0.0,
+      "self_training_improved_over_sup50": true
+    }
+  },
+  "threshold_sweep": [
+    {
+      "tau": 0.65,
+      "cap_mode": "uncapped",
+      "iterations_run": 2,
+      "accepted_count": 489,
+      "total_pool_count": 798,
+      "accepted_pct": 61.28,
+      "purity_pct": 86.71,
+      "val_metrics": {
+        "accuracy": 0.75,
+        "macro_precision": 0.6423,
+        "macro_recall": 0.5421,
+        "macro_f1": 0.5701,
+        "weighted_f1": 0.7191,
+        "rare_macro_f1": 0.5053
+      },
+      "passes_rare_guard": true
+    },
+    {
+      "tau": 0.7,
+      "cap_mode": "uncapped",
+      "iterations_run": 2,
+      "accepted_count": 431,
+      "total_pool_count": 798,
+      "accepted_pct": 54.01,
+      "purity_pct": 89.1,
+      "val_metrics": {
+        "accuracy": 0.75,
+        "macro_precision": 0.6212,
+        "macro_recall": 0.543,
+        "macro_f1": 0.5647,
+        "weighted_f1": 0.7325,
+        "rare_macro_f1": 0.452
+      },
+      "passes_rare_guard": false
+    },
+    {
+      "tau": 0.75,
+      "cap_mode": "uncapped",
+      "iterations_run": 2,
+      "accepted_count": 355,
+      "total_pool_count": 798,
+      "accepted_pct": 44.49,
+      "purity_pct": 90.42,
+      "val_metrics": {
+        "accuracy": 0.7812,
+        "macro_precision": 0.6475,
+        "macro_recall": 0.567,
+        "macro_f1": 0.5892,
+        "weighted_f1": 0.7591,
+        "rare_macro_f1": 0.492
+      },
+      "passes_rare_guard": true
+    },
+    {
+      "tau": 0.8,
+      "cap_mode": "uncapped",
+      "iterations_run": 2,
+      "accepted_count": 230,
+      "total_pool_count": 798,
+      "accepted_pct": 28.82,
+      "purity_pct": 94.78,
+      "val_metrics": {
+        "accuracy": 0.7625,
+        "macro_precision": 0.6067,
+        "macro_recall": 0.5402,
+        "macro_f1": 0.5565,
+        "weighted_f1": 0.7372,
+        "rare_macro_f1": 0.452
+      },
+      "passes_rare_guard": false
+    },
+    {
+      "tau": 0.65,
+      "cap_mode": "capped_2x",
+      "iterations_run": 2,
+      "accepted_count": 489,
+      "total_pool_count": 798,
+      "accepted_pct": 61.28,
+      "purity_pct": 86.71,
+      "val_metrics": {
+        "accuracy": 0.75,
+        "macro_precision": 0.6423,
+        "macro_recall": 0.5421,
+        "macro_f1": 0.5701,
+        "weighted_f1": 0.7191,
+        "rare_macro_f1": 0.5053
+      },
+      "passes_rare_guard": true
+    },
+    {
+      "tau": 0.7,
+      "cap_mode": "capped_2x",
+      "iterations_run": 2,
+      "accepted_count": 431,
+      "total_pool_count": 798,
+      "accepted_pct": 54.01,
+      "purity_pct": 89.1,
+      "val_metrics": {
+        "accuracy": 0.75,
+        "macro_precision": 0.6212,
+        "macro_recall": 0.543,
+        "macro_f1": 0.5647,
+        "weighted_f1": 0.7325,
+        "rare_macro_f1": 0.452
+      },
+      "passes_rare_guard": false
+    },
+    {
+      "tau": 0.75,
+      "cap_mode": "capped_2x",
+      "iterations_run": 2,
+      "accepted_count": 355,
+      "total_pool_count": 798,
+      "accepted_pct": 44.49,
+      "purity_pct": 90.42,
+      "val_metrics": {
+        "accuracy": 0.7812,
+        "macro_precision": 0.6475,
+        "macro_recall": 0.567,
+        "macro_f1": 0.5892,
+        "weighted_f1": 0.7591,
+        "rare_macro_f1": 0.492
+      },
+      "passes_rare_guard": true
+    },
+    {
+      "tau": 0.8,
+      "cap_mode": "capped_2x",
+      "iterations_run": 2,
+      "accepted_count": 230,
+      "total_pool_count": 798,
+      "accepted_pct": 28.82,
+      "purity_pct": 94.78,
+      "val_metrics": {
+        "accuracy": 0.7625,
+        "macro_precision": 0.6067,
+        "macro_recall": 0.5402,
+        "macro_f1": 0.5565,
+        "weighted_f1": 0.7372,
+        "rare_macro_f1": 0.452
+      },
+      "passes_rare_guard": false
+    }
+  ],
+  "selected_pseudo_class_distribution": [
+    {
+      "category": "Recharged But Balance Not Updated",
+      "seed_50_count": 166,
+      "pseudo_added_count": 149,
+      "is_rare_core": false
+    },
+    {
+      "category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "seed_50_count": 219,
+      "pseudo_added_count": 128,
+      "is_rare_core": false
+    },
+    {
+      "category": "Meter Non-Communicating",
+      "seed_50_count": 63,
+      "pseudo_added_count": 38,
+      "is_rare_core": false
+    },
+    {
+      "category": "Bill Not Generated",
+      "seed_50_count": 17,
+      "pseudo_added_count": 12,
+      "is_rare_core": false
+    },
+    {
+      "category": "Meter Defective/ Faulty",
+      "seed_50_count": 29,
+      "pseudo_added_count": 8,
+      "is_rare_core": false
+    },
+    {
+      "category": "Meter Burnt",
+      "seed_50_count": 17,
+      "pseudo_added_count": 5,
+      "is_rare_core": false
+    },
+    {
+      "category": "Excess/Less Charge Deduction Related",
+      "seed_50_count": 25,
+      "pseudo_added_count": 4,
+      "is_rare_core": false
+    },
+    {
+      "category": "Login Issue(In Mobile App)",
+      "seed_50_count": 12,
+      "pseudo_added_count": 4,
+      "is_rare_core": true
+    },
+    {
+      "category": "No Daily Deduction Happen",
+      "seed_50_count": 10,
+      "pseudo_added_count": 3,
+      "is_rare_core": true
+    },
+    {
+      "category": "Load/Phase Change Request Not Completed",
+      "seed_50_count": 11,
+      "pseudo_added_count": 2,
+      "is_rare_core": true
+    },
+    {
+      "category": "Power in meter but site disconnected",
+      "seed_50_count": 49,
+      "pseudo_added_count": 2,
+      "is_rare_core": false
+    },
+    {
+      "category": "BALANCE POSITIVE BUT POWER not available in meter",
+      "seed_50_count": 34,
+      "pseudo_added_count": 0,
+      "is_rare_core": false
+    },
+    {
+      "category": "Loose Connection At Terminal/Meter Sparking",
+      "seed_50_count": 5,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "Meter Is Not Disconnecting Although Negative Balance",
+      "seed_50_count": 4,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "Mobile App Crashing/ Not Opening/ Hanging (In Mobile App)",
+      "seed_50_count": 4,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "Never Received Sms",
+      "seed_50_count": 6,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "No Display/Display Faulty",
+      "seed_50_count": 10,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "No Light In Meter",
+      "seed_50_count": 15,
+      "pseudo_added_count": 0,
+      "is_rare_core": false
+    },
+    {
+      "category": "Others",
+      "seed_50_count": 4,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "Others (App Related)",
+      "seed_50_count": 12,
+      "pseudo_added_count": 0,
+      "is_rare_core": true
+    },
+    {
+      "category": "Reconnection Related",
+      "seed_50_count": 66,
+      "pseudo_added_count": 0,
+      "is_rare_core": false
+    },
+    {
+      "category": "Sudden Deduction Happen",
+      "seed_50_count": 21,
+      "pseudo_added_count": 0,
+      "is_rare_core": false
+    }
+  ],
+  "extra_unlabeled_run": null,
+  "retention_decision": {
+    "retained_model": "Full-Supervised-100%",
+    "retained_model_path": "models\\final_classifier.joblib",
+    "model_size_kb": 3938.76,
+    "training_row_count": 1597,
+    "feature_type": "word_char",
+    "svc_params": {
+      "C": 0.25,
+      "class_weight": "balanced"
+    },
+    "is_calibrated_wrapper": true,
+    "classes": [
+      "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "BALANCE POSITIVE BUT POWER not available in meter",
+      "Bill Not Generated",
+      "Excess/Less Charge Deduction Related",
+      "Load/Phase Change Request Not Completed",
+      "Login Issue(In Mobile App)",
+      "Loose Connection At Terminal/Meter Sparking",
+      "Meter Burnt",
+      "Meter Defective/ Faulty",
+      "Meter Is Not Disconnecting Although Negative Balance",
+      "Meter Non-Communicating",
+      "Mobile App Crashing/ Not Opening/ Hanging (In Mobile App)",
+      "Never Received Sms",
+      "No Daily Deduction Happen",
+      "No Display/Display Faulty",
+      "No Light In Meter",
+      "Others",
+      "Others (App Related)",
+      "Power in meter but site disconnected",
+      "Recharged But Balance Not Updated",
+      "Reconnection Related",
+      "Sudden Deduction Happen"
+    ],
+    "retention_reason": "Retained Full-Supervised-100% (1,597 verified rows) per Section 5.3 safeguard: no external --extra-unlabeled data was supplied, and the controlled 50% self-training experiment does not exceed full verified supervision."
+  }
+}

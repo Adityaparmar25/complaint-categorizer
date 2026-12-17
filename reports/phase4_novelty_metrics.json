@@ -1,0 +1,142 @@
+{
+  "thresholds": {
+    "accept_prob": 0.55,
+    "accept_margin": 0.2,
+    "min_similarity": 0.39,
+    "val_accepted_coverage_pct": 69.06,
+    "val_accepted_accuracy_pct": 93.21
+  },
+  "eval_pool_summary": {
+    "familiar_test_rows": 320,
+    "unseen_rare_rows": 63,
+    "uncertain_unfamiliar_pool_rows": 144
+  },
+  "routing_breakdown": {
+    "familiar_test": {
+      "total": 320,
+      "counts": {
+        "Existing Category": 226,
+        "Review Recommended": 69,
+        "Potential New Category": 25
+      },
+      "pcts": {
+        "Existing Category": 70.62,
+        "Review Recommended": 21.56,
+        "Potential New Category": 7.81
+      },
+      "existing_category_accuracy_pct": 87.61
+    },
+    "unseen_rare": {
+      "total": 63,
+      "counts": {
+        "Existing Category": 9,
+        "Review Recommended": 49,
+        "Potential New Category": 5
+      },
+      "pcts": {
+        "Existing Category": 14.29,
+        "Review Recommended": 77.78,
+        "Potential New Category": 7.94
+      },
+      "existing_category_accuracy_pct": null
+    }
+  },
+  "clustering_comparison": {
+    "kmeans": {
+      "params": {
+        "k": 6
+      },
+      "raw_clusters_found": 6,
+      "qualifying_candidate_groups": 6,
+      "rejected_clusters": 0,
+      "clustered_candidate_rows": 144,
+      "unclustered_or_rejected_rows": 0,
+      "noise_ratio": 0.0,
+      "silhouette_cosine": 0.0786,
+      "posthoc_purity": {
+        "candidate_purity_pct": 23.61,
+        "rows_in_candidates": 144
+      }
+    },
+    "dbscan": {
+      "params": {
+        "eps": 0.55,
+        "min_samples": 4
+      },
+      "raw_clusters_found": 3,
+      "qualifying_candidate_groups": 3,
+      "rejected_clusters": 0,
+      "clustered_candidate_rows": 30,
+      "unclustered_or_rejected_rows": 114,
+      "noise_ratio": 0.7917,
+      "silhouette_cosine": 0.2987,
+      "posthoc_purity": {
+        "candidate_purity_pct": 43.33,
+        "rows_in_candidates": 30
+      }
+    },
+    "selected_method": "dbscan",
+    "selection_reason": "DBSCAN cleanly isolated dense unfamiliar pockets into qualifying candidate clusters while leaving scattered ambiguous complaints in Review Recommended without forcing diffuse points into catch-all clusters."
+  },
+  "candidate_groups": [
+    {
+      "candidate_id": "CAND-01",
+      "complaint_count": 19,
+      "mean_cohesion": 0.5971,
+      "top_keywords": [
+        "light",
+        "meter",
+        "meter light",
+        "balance",
+        "positive"
+      ],
+      "top_existing_predictions": [
+        "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+        "BALANCE POSITIVE BUT POWER not available in meter",
+        "Reconnection Related"
+      ],
+      "mean_confidence": 0.4445,
+      "mean_similarity": 0.7247,
+      "candidate_status": "Candidate (Unconfirmed)"
+    },
+    {
+      "candidate_id": "CAND-02",
+      "complaint_count": 7,
+      "mean_cohesion": 0.6872,
+      "top_keywords": [
+        "\u092e\u0940\u091f\u0930",
+        "\u092e\u0940\u091f\u0930 line",
+        "line",
+        "\u0932\u093e\u0907\u091f",
+        "\u0928\u0939\u0940"
+      ],
+      "top_existing_predictions": [
+        "No Light In Meter",
+        "Load/Phase Change Request Not Completed",
+        "Excess/Less Charge Deduction Related"
+      ],
+      "mean_confidence": 0.2683,
+      "mean_similarity": 0.7286,
+      "candidate_status": "Candidate (Unconfirmed)"
+    },
+    {
+      "candidate_id": "CAND-03",
+      "complaint_count": 4,
+      "mean_cohesion": 0.8188,
+      "top_keywords": [
+        "recharge",
+        "recharge bt",
+        "bt connected",
+        "bt",
+        "connected"
+      ],
+      "top_existing_predictions": [
+        "Recharged But Balance Not Updated",
+        "Reconnection Related"
+      ],
+      "mean_confidence": 0.3412,
+      "mean_similarity": 0.4844,
+      "candidate_status": "Candidate (Unconfirmed)"
+    }
+  ]
+}

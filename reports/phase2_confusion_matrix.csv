@@ -1,0 +1,23 @@
+true_category,"BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",BALANCE POSITIVE BUT POWER not available in meter,Bill Not Generated,Excess/Less Charge Deduction Related,Load/Phase Change Request Not Completed,Login Issue(In Mobile App),Loose Connection At Terminal/Meter Sparking,Meter Burnt,Meter Defective/ Faulty,Meter Is Not Disconnecting Although Negative Balance,Meter Non-Communicating,Mobile App Crashing/ Not Opening/ Hanging (In Mobile App),Never Received Sms,No Daily Deduction Happen,No Display/Display Faulty,No Light In Meter,Others,Others (App Related),Power in meter but site disconnected,Recharged But Balance Not Updated,Reconnection Related,Sudden Deduction Happen
+"BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",84,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,2,0
+BALANCE POSITIVE BUT POWER not available in meter,9,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0
+Bill Not Generated,0,0,6,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0
+Excess/Less Charge Deduction Related,0,0,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Load/Phase Change Request Not Completed,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Login Issue(In Mobile App),0,0,0,0,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+Loose Connection At Terminal/Meter Sparking,1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Meter Burnt,1,0,0,0,0,0,1,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+Meter Defective/ Faulty,1,1,0,0,0,0,1,2,4,0,1,0,0,0,0,1,0,0,0,0,0,0
+Meter Is Not Disconnecting Although Negative Balance,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0
+Meter Non-Communicating,0,0,1,0,0,0,0,0,0,0,23,0,0,0,0,0,0,0,0,1,0,0
+Mobile App Crashing/ Not Opening/ Hanging (In Mobile App),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0
+Never Received Sms,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0
+No Daily Deduction Happen,0,0,0,0,0,0,0,0,0,0,2,0,0,2,0,0,0,0,0,0,0,0
+No Display/Display Faulty,0,0,0,0,0,0,0,1,0,0,0,0,0,0,3,0,0,0,0,0,0,0
+No Light In Meter,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,1,0,0,0
+Others,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0
+Others (App Related),1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0
+Power in meter but site disconnected,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,7,0,1,0
+Recharged But Balance Not Updated,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,62,1,0
+Reconnection Related,16,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,9,0
+Sudden Deduction Happen,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6

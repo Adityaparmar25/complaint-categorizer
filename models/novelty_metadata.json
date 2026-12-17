@@ -1,0 +1,18 @@
+{
+  "thresholds": {
+    "accept_prob": 0.55,
+    "accept_margin": 0.2,
+    "min_similarity": 0.39,
+    "val_accepted_coverage_pct": 69.06,
+    "val_accepted_accuracy_pct": 93.21
+  },
+  "selected_method": "dbscan",
+  "method_params": {
+    "eps": 0.55,
+    "min_samples": 4
+  },
+  "selection_reason": "DBSCAN cleanly isolated dense unfamiliar pockets into qualifying candidate clusters while leaving scattered ambiguous complaints in Review Recommended without forcing diffuse points into catch-all clusters.",
+  "min_cluster_size": 4,
+  "min_cluster_cohesion": 0.25,
+  "train_reference_rows": 1597
+}

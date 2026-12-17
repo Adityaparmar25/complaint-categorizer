@@ -1,0 +1,476 @@
+{
+  "winner_family": "LinearSVC",
+  "winner_saved_calibrated": true,
+  "winner_model_path": "models\\baseline_supervised.joblib",
+  "winner_model_size_kb": 3938.76,
+  "selection_criterion": "val.csv Macro F1",
+  "finalists": {
+    "MultinomialNB": {
+      "family": "MultinomialNB",
+      "feature_type": "word_char",
+      "params": {
+        "alpha": 0.1
+      },
+      "train_time_s": 0.592,
+      "val_metrics": {
+        "accuracy": 0.7219,
+        "macro_precision": 0.6368,
+        "macro_recall": 0.5261,
+        "macro_f1": 0.5393,
+        "weighted_f1": 0.6919
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.4888,
+        "macro_f1_std": 0.0474
+      },
+      "test_metrics": {
+        "accuracy": 0.6781,
+        "macro_precision": 0.5308,
+        "macro_recall": 0.4806,
+        "macro_f1": 0.4833,
+        "weighted_f1": 0.6458
+      },
+      "inference_latency_ms_320_rows": 99.43,
+      "model_size_kb": 3278.25
+    },
+    "LogisticRegression": {
+      "family": "LogisticRegression",
+      "feature_type": "word_char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 2.126,
+      "val_metrics": {
+        "accuracy": 0.7375,
+        "macro_precision": 0.6733,
+        "macro_recall": 0.6978,
+        "macro_f1": 0.6668,
+        "weighted_f1": 0.747
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.6101,
+        "macro_f1_std": 0.0415
+      },
+      "test_metrics": {
+        "accuracy": 0.6844,
+        "macro_precision": 0.5777,
+        "macro_recall": 0.5633,
+        "macro_f1": 0.5538,
+        "weighted_f1": 0.6962
+      },
+      "inference_latency_ms_320_rows": 96.73,
+      "model_size_kb": 1722.91
+    },
+    "LinearSVC": {
+      "family": "LinearSVC",
+      "feature_type": "word_char",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 0.847,
+      "val_metrics": {
+        "accuracy": 0.7937,
+        "macro_precision": 0.7164,
+        "macro_recall": 0.7077,
+        "macro_f1": 0.697,
+        "weighted_f1": 0.7957
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.6228,
+        "macro_f1_std": 0.0299
+      },
+      "test_metrics": {
+        "accuracy": 0.7156,
+        "macro_precision": 0.5944,
+        "macro_recall": 0.5789,
+        "macro_f1": 0.5695,
+        "weighted_f1": 0.7092
+      },
+      "inference_latency_ms_320_rows": 118.65,
+      "model_size_kb": 1722.78,
+      "calibrated": {
+        "cv_folds": 3,
+        "train_time_s": 2.714,
+        "val_metrics": {
+          "accuracy": 0.7969,
+          "macro_precision": 0.6953,
+          "macro_recall": 0.6186,
+          "macro_f1": 0.6389,
+          "weighted_f1": 0.7769
+        },
+        "test_metrics": {
+          "accuracy": 0.7469,
+          "macro_precision": 0.6356,
+          "macro_recall": 0.5521,
+          "macro_f1": 0.573,
+          "weighted_f1": 0.7275
+        },
+        "inference_latency_ms_320_rows": 301.21
+      }
+    }
+  },
+  "feature_comparison": [
+    {
+      "family": "MultinomialNB",
+      "feature_type": "word",
+      "params": {
+        "alpha": 0.1
+      },
+      "train_time_s": 0.366,
+      "val_metrics": {
+        "accuracy": 0.7094,
+        "macro_precision": 0.4976,
+        "macro_recall": 0.4294,
+        "macro_f1": 0.4339,
+        "weighted_f1": 0.667
+      }
+    },
+    {
+      "family": "MultinomialNB",
+      "feature_type": "word_char",
+      "params": {
+        "alpha": 0.1
+      },
+      "train_time_s": 0.592,
+      "val_metrics": {
+        "accuracy": 0.7219,
+        "macro_precision": 0.6368,
+        "macro_recall": 0.5261,
+        "macro_f1": 0.5393,
+        "weighted_f1": 0.6919
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.4888,
+        "macro_f1_std": 0.0474
+      },
+      "test_metrics": {
+        "accuracy": 0.6781,
+        "macro_precision": 0.5308,
+        "macro_recall": 0.4806,
+        "macro_f1": 0.4833,
+        "weighted_f1": 0.6458
+      },
+      "inference_latency_ms_320_rows": 99.43,
+      "model_size_kb": 3278.25
+    },
+    {
+      "family": "LogisticRegression",
+      "feature_type": "word",
+      "params": {
+        "C": 5.0,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 0.885,
+      "val_metrics": {
+        "accuracy": 0.7375,
+        "macro_precision": 0.6919,
+        "macro_recall": 0.6773,
+        "macro_f1": 0.6664,
+        "weighted_f1": 0.7456
+      }
+    },
+    {
+      "family": "LogisticRegression",
+      "feature_type": "word_char",
+      "params": {
+        "C": 1.0,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 2.126,
+      "val_metrics": {
+        "accuracy": 0.7375,
+        "macro_precision": 0.6733,
+        "macro_recall": 0.6978,
+        "macro_f1": 0.6668,
+        "weighted_f1": 0.747
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.6101,
+        "macro_f1_std": 0.0415
+      },
+      "test_metrics": {
+        "accuracy": 0.6844,
+        "macro_precision": 0.5777,
+        "macro_recall": 0.5633,
+        "macro_f1": 0.5538,
+        "weighted_f1": 0.6962
+      },
+      "inference_latency_ms_320_rows": 96.73,
+      "model_size_kb": 1722.91
+    },
+    {
+      "family": "LinearSVC",
+      "feature_type": "word",
+      "params": {
+        "C": 0.5,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 0.178,
+      "val_metrics": {
+        "accuracy": 0.7875,
+        "macro_precision": 0.6643,
+        "macro_recall": 0.6866,
+        "macro_f1": 0.661,
+        "weighted_f1": 0.7875
+      }
+    },
+    {
+      "family": "LinearSVC",
+      "feature_type": "word_char",
+      "params": {
+        "C": 0.25,
+        "class_weight": "balanced"
+      },
+      "train_time_s": 0.847,
+      "val_metrics": {
+        "accuracy": 0.7937,
+        "macro_precision": 0.7164,
+        "macro_recall": 0.7077,
+        "macro_f1": 0.697,
+        "weighted_f1": 0.7957
+      },
+      "grouped_cv": {
+        "n_splits": 5,
+        "macro_f1_mean": 0.6228,
+        "macro_f1_std": 0.0299
+      },
+      "test_metrics": {
+        "accuracy": 0.7156,
+        "macro_precision": 0.5944,
+        "macro_recall": 0.5789,
+        "macro_f1": 0.5695,
+        "weighted_f1": 0.7092
+      },
+      "inference_latency_ms_320_rows": 118.65,
+      "model_size_kb": 1722.78,
+      "calibrated": {
+        "cv_folds": 3,
+        "train_time_s": 2.714,
+        "val_metrics": {
+          "accuracy": 0.7969,
+          "macro_precision": 0.6953,
+          "macro_recall": 0.6186,
+          "macro_f1": 0.6389,
+          "weighted_f1": 0.7769
+        },
+        "test_metrics": {
+          "accuracy": 0.7469,
+          "macro_precision": 0.6356,
+          "macro_recall": 0.5521,
+          "macro_f1": 0.573,
+          "weighted_f1": 0.7275
+        },
+        "inference_latency_ms_320_rows": 301.21
+      }
+    }
+  ],
+  "calibration_audit": {
+    "LogisticRegression": {
+      "val_calibration": {
+        "brier_score": 0.4485,
+        "ece_10_bins": 0.2579
+      },
+      "test_calibration": {
+        "brier_score": 0.4739,
+        "ece_10_bins": 0.2057
+      },
+      "val_thresholds": [
+        {
+          "threshold": 0.5,
+          "count": 125,
+          "coverage_pct": 39.06,
+          "accuracy_pct": 95.2
+        },
+        {
+          "threshold": 0.6,
+          "count": 108,
+          "coverage_pct": 33.75,
+          "accuracy_pct": 98.15
+        },
+        {
+          "threshold": 0.7,
+          "count": 72,
+          "coverage_pct": 22.5,
+          "accuracy_pct": 98.61
+        },
+        {
+          "threshold": 0.8,
+          "count": 45,
+          "coverage_pct": 14.06,
+          "accuracy_pct": 100.0
+        },
+        {
+          "threshold": 0.9,
+          "count": 20,
+          "coverage_pct": 6.25,
+          "accuracy_pct": 100.0
+        }
+      ],
+      "test_thresholds": [
+        {
+          "threshold": 0.5,
+          "count": 129,
+          "coverage_pct": 40.31,
+          "accuracy_pct": 97.67
+        },
+        {
+          "threshold": 0.6,
+          "count": 99,
+          "coverage_pct": 30.94,
+          "accuracy_pct": 97.98
+        },
+        {
+          "threshold": 0.7,
+          "count": 72,
+          "coverage_pct": 22.5,
+          "accuracy_pct": 98.61
+        },
+        {
+          "threshold": 0.8,
+          "count": 44,
+          "coverage_pct": 13.75,
+          "accuracy_pct": 100.0
+        },
+        {
+          "threshold": 0.9,
+          "count": 10,
+          "coverage_pct": 3.12,
+          "accuracy_pct": 100.0
+        }
+      ]
+    },
+    "CalibratedLinearSVC": {
+      "val_calibration": {
+        "brier_score": 0.3034,
+        "ece_10_bins": 0.1777
+      },
+      "test_calibration": {
+        "brier_score": 0.3809,
+        "ece_10_bins": 0.1225
+      },
+      "val_thresholds": [
+        {
+          "threshold": 0.5,
+          "count": 247,
+          "coverage_pct": 77.19,
+          "accuracy_pct": 91.9
+        },
+        {
+          "threshold": 0.6,
+          "count": 206,
+          "coverage_pct": 64.38,
+          "accuracy_pct": 95.15
+        },
+        {
+          "threshold": 0.7,
+          "count": 156,
+          "coverage_pct": 48.75,
+          "accuracy_pct": 98.08
+        },
+        {
+          "threshold": 0.8,
+          "count": 97,
+          "coverage_pct": 30.31,
+          "accuracy_pct": 100.0
+        },
+        {
+          "threshold": 0.9,
+          "count": 0,
+          "coverage_pct": 0.0,
+          "accuracy_pct": null
+        }
+      ],
+      "test_thresholds": [
+        {
+          "threshold": 0.5,
+          "count": 240,
+          "coverage_pct": 75.0,
+          "accuracy_pct": 86.25
+        },
+        {
+          "threshold": 0.6,
+          "count": 209,
+          "coverage_pct": 65.31,
+          "accuracy_pct": 88.52
+        },
+        {
+          "threshold": 0.7,
+          "count": 182,
+          "coverage_pct": 56.88,
+          "accuracy_pct": 90.11
+        },
+        {
+          "threshold": 0.8,
+          "count": 89,
+          "coverage_pct": 27.81,
+          "accuracy_pct": 97.75
+        },
+        {
+          "threshold": 0.9,
+          "count": 0,
+          "coverage_pct": 0.0,
+          "accuracy_pct": null
+        }
+      ]
+    }
+  },
+  "top_10_confused_pairs_test": [
+    {
+      "true_category": "Reconnection Related",
+      "predicted_category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "count": 16
+    },
+    {
+      "true_category": "BALANCE POSITIVE BUT POWER not available in meter",
+      "predicted_category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "count": 9
+    },
+    {
+      "true_category": "Power in meter but site disconnected",
+      "predicted_category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "count": 8
+    },
+    {
+      "true_category": "Power in meter but site disconnected",
+      "predicted_category": "No Light In Meter",
+      "count": 4
+    },
+    {
+      "true_category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "predicted_category": "Reconnection Related",
+      "count": 2
+    },
+    {
+      "true_category": "Meter Defective/ Faulty",
+      "predicted_category": "Meter Burnt",
+      "count": 2
+    },
+    {
+      "true_category": "No Daily Deduction Happen",
+      "predicted_category": "Meter Non-Communicating",
+      "count": 2
+    },
+    {
+      "true_category": "No Light In Meter",
+      "predicted_category": "BALANCE POSITIVE BUT POWER not available in meter",
+      "count": 2
+    },
+    {
+      "true_category": "Others (App Related)",
+      "predicted_category": "No Light In Meter",
+      "count": 2
+    },
+    {
+      "true_category": "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+      "predicted_category": "Power in meter but site disconnected",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "retained_model": "Full-Supervised-100%",
+  "retained_model_path": "models\\final_classifier.joblib",
+  "model_size_kb": 3938.76,
+  "training_row_count": 1597,
+  "feature_type": "word_char",
+  "svc_params": {
+    "C": 0.25,
+    "class_weight": "balanced"
+  },
+  "is_calibrated_wrapper": true,
+  "classes": [
+    "BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",
+    "BALANCE POSITIVE BUT POWER not available in meter",
+    "Bill Not Generated",
+    "Excess/Less Charge Deduction Related",
+    "Load/Phase Change Request Not Completed",
+    "Login Issue(In Mobile App)",
+    "Loose Connection At Terminal/Meter Sparking",
+    "Meter Burnt",
+    "Meter Defective/ Faulty",
+    "Meter Is Not Disconnecting Although Negative Balance",
+    "Meter Non-Communicating",
+    "Mobile App Crashing/ Not Opening/ Hanging (In Mobile App)",
+    "Never Received Sms",
+    "No Daily Deduction Happen",
+    "No Display/Display Faulty",
+    "No Light In Meter",
+    "Others",
+    "Others (App Related)",
+    "Power in meter but site disconnected",
+    "Recharged But Balance Not Updated",
+    "Reconnection Related",
+    "Sudden Deduction Happen"
+  ],
+  "retention_reason": "Retained Full-Supervised-100% (1,597 verified rows) per Section 5.3 safeguard: no external --extra-unlabeled data was supplied, and the controlled 50% self-training experiment does not exceed full verified supervision."
+}

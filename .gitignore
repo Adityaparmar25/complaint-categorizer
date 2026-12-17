@@ -1,0 +1,34 @@
+# Confidential customer data and raw/processed datasets
+data/raw/*
+data/processed/*
+
+# Trained model artifacts
+models/*.joblib
+
+# PyInstaller build and release artifacts
+dist/
+build/
+release/
+*.spec
+
+# Temporary Excel, PDF, HTML, and OS files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+*.tmp
+*.temp.xlsx
+*.temp.pdf
+*.tmp.pdf
+*.log
+Thumbs.db
+.DS_Store
+*_categorized.xlsx
+*_summary_report.pdf
+*_interactive_dashboard.html
+
+# Python & virtual environment artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/

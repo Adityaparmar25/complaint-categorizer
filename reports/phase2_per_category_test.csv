@@ -1,0 +1,23 @@
+category,precision,recall,f1,support,is_rare_test_support_le_5
+Mobile App Crashing/ Not Opening/ Hanging (In Mobile App),0.0,0.0,0.0,1,True
+Meter Is Not Disconnecting Although Negative Balance,0.0,0.0,0.0,2,True
+Others,0.0,0.0,0.0,2,True
+Others (App Related),0.3333,0.2,0.25,5,True
+BALANCE POSITIVE BUT POWER not available in meter,0.5714,0.2857,0.381,14,False
+Loose Connection At Terminal/Meter Sparking,0.3333,0.5,0.4,2,True
+No Light In Meter,0.3077,0.5714,0.4,7,False
+Power in meter but site disconnected,0.5833,0.35,0.4375,20,False
+Reconnection Related,0.6429,0.3462,0.45,26,False
+Meter Defective/ Faulty,0.8,0.3636,0.5,11,False
+No Daily Deduction Happen,0.6667,0.5,0.5714,4,True
+Never Received Sms,1.0,0.5,0.6667,2,True
+Meter Burnt,0.625,0.7143,0.6667,7,False
+Bill Not Generated,0.75,0.75,0.75,8,False
+"BALANCE POSITIVE , POWER available in meter but power not available (DISCONNECTED)",0.6829,0.9545,0.7962,88,False
+Login Issue(In Mobile App),1.0,0.75,0.8571,4,True
+No Display/Display Faulty,1.0,0.75,0.8571,4,True
+Sudden Deduction Happen,1.0,0.75,0.8571,8,False
+Meter Non-Communicating,0.8846,0.92,0.902,25,False
+Excess/Less Charge Deduction Related,0.8333,1.0,0.9091,10,False
+Recharged But Balance Not Updated,0.9688,0.9394,0.9538,66,False
+Load/Phase Change Request Not Completed,1.0,1.0,1.0,4,True
